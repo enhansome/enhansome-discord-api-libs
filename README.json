@@ -114,7 +114,7 @@
                 "open_issues": 18,
                 "owner": "Cogmasters",
                 "repo": "concord",
-                "stars": 672,
+                "stars": 671,
                 "topics": [
                   "api-client",
                   "api-rest",
@@ -431,8 +431,8 @@
                 "id": 381022279,
                 "language": "C#",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-26T14:38:39Z",
-                "open_issues": 7,
+                "last_commit": "2026-11-29T02:52:33Z",
+                "open_issues": 8,
                 "owner": "Aiko-IT-Systems",
                 "repo": "DisCatSharp",
                 "stars": 140,
@@ -532,7 +532,7 @@
                 "open_issues": 5,
                 "owner": "brainboxdotcc",
                 "repo": "DPP",
-                "stars": 1401,
+                "stars": 1403,
                 "topics": [
                   "api",
                   "api-client",
@@ -1114,7 +1114,7 @@
                 "open_issues": 234,
                 "owner": "bwmarrin",
                 "repo": "discordgo",
-                "stars": 5996,
+                "stars": 5997,
                 "topics": [
                   "discord",
                   "discord-api",
@@ -1172,7 +1172,7 @@
                 "language": "Go",
                 "license": "ISC",
                 "last_commit": "2026-11-16T18:43:05Z",
-                "open_issues": 38,
+                "open_issues": 40,
                 "owner": "diamondburned",
                 "repo": "arikawa",
                 "stars": 609,
@@ -1425,7 +1425,7 @@
                 "open_issues": 81,
                 "owner": "discord-jda",
                 "repo": "JDA",
-                "stars": 4693,
+                "stars": 4694,
                 "topics": [
                   "api",
                   "api-wrapper",
@@ -1456,10 +1456,10 @@
                 "language": "Java",
                 "license": "LGPL-3.0",
                 "last_commit": "2026-11-23T12:01:48Z",
-                "open_issues": 31,
+                "open_issues": 32,
                 "owner": "Discord4J",
                 "repo": "Discord4J",
-                "stars": 1923,
+                "stars": 1922,
                 "topics": [
                   "api",
                   "bot",
@@ -1497,7 +1497,7 @@
                 "open_issues": 112,
                 "owner": "Javacord",
                 "repo": "Javacord",
-                "stars": 765,
+                "stars": 766,
                 "topics": [
                   "api",
                   "bot",
@@ -1772,7 +1772,7 @@
                 "open_issues": 66,
                 "owner": "kordlib",
                 "repo": "kord",
-                "stars": 1061,
+                "stars": 1062,
                 "topics": [
                   "discord",
                   "discord-api",
@@ -2206,7 +2206,7 @@
                 "open_issues": 193,
                 "owner": "Rapptz",
                 "repo": "discord.py",
-                "stars": 16215,
+                "stars": 16213,
                 "topics": [
                   "bot",
                   "discord",
@@ -2235,7 +2235,7 @@
                 "open_issues": 92,
                 "owner": "Pycord-Development",
                 "repo": "pycord",
-                "stars": 2964,
+                "stars": 2962,
                 "topics": [
                   "discord",
                   "discord-api",
@@ -2267,7 +2267,7 @@
                 "open_issues": 72,
                 "owner": "nextcord",
                 "repo": "nextcord",
-                "stars": 1255,
+                "stars": 1254,
                 "topics": [
                   "api-wrapper",
                   "bot-framework",
@@ -2362,11 +2362,11 @@
                 "id": 400763760,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T13:38:27Z",
+                "last_commit": "2026-11-28T15:53:01Z",
                 "open_issues": 97,
                 "owner": "DisnakeDev",
                 "repo": "disnake",
-                "stars": 772,
+                "stars": 771,
                 "topics": [
                   "application-commands",
                   "bot",
@@ -2789,7 +2789,7 @@
                 "open_issues": 51,
                 "owner": "serenity-rs",
                 "repo": "serenity",
-                "stars": 5667,
+                "stars": 5668,
                 "topics": [
                   "discord",
                   "discord-api",
@@ -3110,10 +3110,10 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T21:39:32Z",
-                "open_issues": 131,
+                "open_issues": 130,
                 "owner": "discordjs",
                 "repo": "discord.js",
-                "stars": 26835,
+                "stars": 26840,
                 "topics": [
                   "bot",
                   "discord",
@@ -3140,8 +3140,8 @@
                 "id": 238842359,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T02:31:41Z",
-                "open_issues": 37,
+                "last_commit": "2026-11-28T23:01:49Z",
+                "open_issues": 35,
                 "owner": "discordeno",
                 "repo": "discordeno",
                 "stars": 943,
@@ -3174,7 +3174,7 @@
                 "id": 281080399,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T00:23:57Z",
+                "last_commit": "2026-11-28T13:05:29Z",
                 "open_issues": 20,
                 "owner": "sapphiredev",
                 "repo": "framework",
@@ -3205,7 +3205,7 @@
                 "open_issues": 7,
                 "owner": "discord",
                 "repo": "discord-interactions-js",
-                "stars": 523,
+                "stars": 522,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:29:43.235Z"
@@ -3256,7 +3256,7 @@
                 "open_issues": 1,
                 "owner": "tiramisulabs",
                 "repo": "seyfert",
-                "stars": 333,
+                "stars": 334,
                 "topics": [
                   "biscuit",
                   "bun",
@@ -3533,7 +3533,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T07:58:03.520Z",
+    "last_updated": "2026-11-29T07:38:12.850Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of open-source Discord API Libraries",
@@ -3541,7 +3541,7 @@
       "id": 291793513,
       "language": "JavaScript",
       "license": "Apache-2.0",
-      "last_commit": "2026-11-28T06:01:47Z",
+      "last_commit": "2026-11-29T05:10:25Z",
       "open_issues": 7,
       "owner": "apacheli",
       "repo": "discord-api-libs",
@@ -3565,7 +3565,7 @@
         "resources"
       ]
     },
-    "original_repository_sha": "3eb6bfc0390b98d7d279d9919b7d260335246506",
+    "original_repository_sha": "99c137b2d47875da1139273f24231dfb8574d321",
     "enhanced_repository": "enhansome/enhansome-discord-api-libs",
     "enhanced_repository_description": null,
     "title": "Awesome Discord API Libraries 🚀 with stars"
