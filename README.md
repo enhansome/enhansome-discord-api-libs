@@ -15,7 +15,7 @@ Something off? Want to contribute? Take a peek at [our contributing guide](CONTR
 
 ### Tools
 
-* [discord-api-docs](https://github.com/discord/discord-api-docs) ⭐ 6,541 | 🐛 303 | 🌐 MDX | 📅 2026-11-25
+* [discord-api-docs](https://github.com/discord/discord-api-docs) ⭐ 6,543 | 🐛 306 | 🌐 MDX | 📅 2026-11-25
 * [discord-api-spec](https://github.com/discord/discord-api-spec) ⭐ 322 | 🐛 15 | 📅 2026-11-24
 * [Discord Developer Documentation](https://discord.com/developers/docs/intro)
 
@@ -27,7 +27,7 @@ Something off? Want to contribute? Take a peek at [our contributing guide](CONTR
 
 ### C
 
-* [concord](https://github.com/Cogmasters/concord) ⭐ 671 | 🐛 18 | 🌐 C | 📅 2026-11-16 - A Discord API wrapper library made in C
+* [concord](https://github.com/Cogmasters/concord) ⭐ 670 | 🐛 18 | 🌐 C | 📅 2026-11-16 - A Discord API wrapper library made in C
 * [orca](https://github.com/cee-studio/orca) ⭐ 361 | 🐛 6 | 🌐 C | 📅 2025-03-03 - C Multi-REST API library for Discord, Slack, Reddit, etc.
 * [libdiscord](https://github.com/dxing97/libdiscord) ⚠️ Archived **(archived)** - A Discord library written in C
 
@@ -40,13 +40,13 @@ Something off? Want to contribute? Take a peek at [our contributing guide](CONTR
 * [Remora.Discord](https://github.com/Remora/Remora.Discord) ⭐ 260 | 🐛 21 | 🌐 C# | 📅 2026-09-23 - A data-oriented C# Discord library, focused on high-performance concurrency and robust design.
 * [Disqord](https://github.com/Quahu/Disqord) ⭐ 170 | 🐛 2 | 🌐 C# | 📅 2026-10-18 - Asynchronous Discord API wrapper and bot framework for .NET.
 * [Discord.Net-Labs](https://github.com/Discord-Net-Labs/Discord.Net-Labs) ⚠️ Archived **(archived)** - An experimental fork of Discord.Net that implements the newest discord features for testing and development to eventually get merged into Discord.Net
-* [DisCatSharp](https://github.com/Aiko-IT-Systems/DisCatSharp) ⭐ 140 | 🐛 8 | 🌐 C# | 📅 2026-11-29 - Your library to write discord apps in C# with focus on always providing access to the latest discord features
+* [DisCatSharp](https://github.com/Aiko-IT-Systems/DisCatSharp) ⭐ 140 | 🐛 8 | 🌐 C# | 📅 2026-11-30 - Your library to write discord apps in C# with focus on always providing access to the latest discord features
 * [DiscordUnity](https://github.com/DiscordUnity/DiscordUnity) ⭐ 68 | 🐛 8 | 🌐 C# | 📅 2022-12-08 - A DiscordAPI made for Unity and only usable for Unity. It contains special features to make it all work.
 * [Discore](https://github.com/Francessco121/Discore) ⚠️ Archived **(archived)** - A light-weight .NET library for creating Discord bots.
 
 ### C++
 
-* [DPP](https://github.com/brainboxdotcc/DPP) ⭐ 1,403 | 🐛 5 | 🌐 C++ | 📅 2026-11-23 - C++ Discord API Bot Library - D++ is Lightweight and scalable for small and huge bots!
+* [DPP](https://github.com/brainboxdotcc/DPP) ⭐ 1,403 | 🐛 4 | 🌐 C++ | 📅 2026-11-23 - C++ Discord API Bot Library - D++ is Lightweight and scalable for small and huge bots!
 * [sleepy-discord](https://github.com/yourWaifu/sleepy-discord) ⭐ 698 | 🐛 91 | 🌐 C++ | 📅 2025-12-03 - C++ library for the Discord chat client.
 * [aegis.cpp](https://github.com/zeroxs/aegis.cpp) ⚠️ Archived **(archived)** - Discord C++ library for interfacing with the API. Join our server: <https://discord.gg/w7Y3Bb8>
 * [discordpp](https://github.com/DiscordPP/discordpp) ⭐ 184 | 🐛 1 | 🌐 C++ | 📅 2024-04-24 - A Modularized C++ Library for the Discord API
@@ -84,7 +84,7 @@ Something off? Want to contribute? Take a peek at [our contributing guide](CONTR
 
 ### Gleam
 
-* [discord\_gleam](https://github.com/cyteon/discord_gleam) ⭐ 53 | 🐛 2 | 🌐 Gleam | 📅 2026-10-24 - A library to create discord bots in gleam
+* [discord\_gleam](https://github.com/cyteon/discord_gleam) ⭐ 54 | 🐛 2 | 🌐 Gleam | 📅 2026-10-24 - A library to create discord bots in gleam
 
 ### Go
 
@@ -107,7 +107,7 @@ Something off? Want to contribute? Take a peek at [our contributing guide](CONTR
 
 ### Java
 
-* [JDA](https://github.com/discord-jda/JDA) ⭐ 4,694 | 🐛 81 | 🌐 Java | 📅 2026-10-23 - Java wrapper for the popular chat & VOIP service: Discord <https://discord.com>
+* [JDA](https://github.com/discord-jda/JDA) ⭐ 4,693 | 🐛 82 | 🌐 Java | 📅 2026-10-23 - Java wrapper for the popular chat & VOIP service: Discord <https://discord.com>
 * [Discord4J](https://github.com/Discord4J/Discord4J) ⭐ 1,922 | 🐛 32 | 🌐 Java | 📅 2026-11-23 - Discord4J is a fast, powerful, unopinionated, reactive library to enable quick and easy development of Discord bots for Java, Kotlin, and other JVM languages using the official Discord Bot API.
 * [Javacord](https://github.com/Javacord/Javacord) ⭐ 766 | 🐛 112 | 🌐 Java | 📅 2025-02-07 - An easy to use multithreaded library for creating Discord bots in Java.
 * [discord-webhooks](https://github.com/MinnDevelopment/discord-webhooks) ⭐ 198 | 🐛 10 | 🌐 Java | 📅 2024-02-28 - Provides easy to use bindings for the Discord Webhook API
@@ -127,9 +127,9 @@ Something off? Want to contribute? Take a peek at [our contributing guide](CONTR
 
 ### Kotlin
 
-* [kord](https://github.com/kordlib/kord) ⭐ 1,062 | 🐛 66 | 🌐 Kotlin | 📅 2026-11-25 - Idiomatic Kotlin Wrapper for The Discord API
+* [kord](https://github.com/kordlib/kord) ⭐ 1,062 | 🐛 67 | 🌐 Kotlin | 📅 2026-11-25 - Idiomatic Kotlin Wrapper for The Discord API
 * [diskord](https://github.com/JesseCorbett/diskord) ⭐ 177 | 🐛 2 | 🌐 Kotlin | 📅 2025-04-12 - A Kotlin client for Discord with a light wrapper on the REST APIs and a simple to use DSL for basic bots.
-* [jda-ktx](https://github.com/MinnDevelopment/jda-ktx) ⭐ 140 | 🐛 1 | 🌐 Kotlin | 📅 2026-07-05 - Collection of useful Kotlin extensions for JDA
+* [jda-ktx](https://github.com/MinnDevelopment/jda-ktx) ⭐ 139 | 🐛 1 | 🌐 Kotlin | 📅 2026-07-05 - Collection of useful Kotlin extensions for JDA
 * [Discord.Kt](https://github.com/Jofairden/Discord.Kt) ⭐ 16 | 🐛 3 | 🌐 Kotlin | 📅 2024-11-08 - A discord library written in Kotlin for Kotlin/JVM
 
 ### Lua
@@ -155,12 +155,12 @@ Something off? Want to contribute? Take a peek at [our contributing guide](CONTR
 
 ### Python
 
-* [discord.py](https://github.com/Rapptz/discord.py) ⭐ 16,213 | 🐛 193 | 🌐 Python | 📅 2026-09-07 - An API wrapper for Discord written in Python.
-* [pycord](https://github.com/Pycord-Development/pycord) ⭐ 2,962 | 🐛 92 | 🌐 Python | 📅 2026-11-28 - Pycord is a modern, easy to use, feature-rich, and async ready API wrapper for Discord written in Python
-* [nextcord](https://github.com/nextcord/nextcord) ⭐ 1,254 | 🐛 72 | 🌐 Python | 📅 2026-11-23 - A Python wrapper for the Discord API forked from discord.py
-* [hikari](https://github.com/hikari-py/hikari) ⭐ 922 | 🐛 52 | 🌐 Python | 📅 2026-11-28 - A Discord API wrapper for Python and asyncio built on good intentions.
-* [interactions.py](https://github.com/interactions-py/interactions.py) ⭐ 874 | 🐛 37 | 🌐 Python | 📅 2026-11-23 - A highly extensible, easy to use, and feature complete bot framework for Discord
-* [disnake](https://github.com/DisnakeDev/disnake) ⭐ 771 | 🐛 97 | 🌐 Python | 📅 2026-11-28 - An API wrapper for Discord written in Python.
+* [discord.py](https://github.com/Rapptz/discord.py) ⭐ 16,213 | 🐛 194 | 🌐 Python | 📅 2026-09-07 - An API wrapper for Discord written in Python.
+* [pycord](https://github.com/Pycord-Development/pycord) ⭐ 2,961 | 🐛 94 | 🌐 Python | 📅 2026-11-30 - Pycord is a modern, easy to use, feature-rich, and async ready API wrapper for Discord written in Python
+* [nextcord](https://github.com/nextcord/nextcord) ⭐ 1,254 | 🐛 73 | 🌐 Python | 📅 2026-11-23 - A Python wrapper for the Discord API forked from discord.py
+* [hikari](https://github.com/hikari-py/hikari) ⭐ 922 | 🐛 52 | 🌐 Python | 📅 2026-11-30 - A Discord API wrapper for Python and asyncio built on good intentions.
+* [interactions.py](https://github.com/interactions-py/interactions.py) ⭐ 874 | 🐛 31 | 🌐 Python | 📅 2026-11-30 - A highly extensible, easy to use, and feature complete bot framework for Discord
+* [disnake](https://github.com/DisnakeDev/disnake) ⭐ 771 | 🐛 98 | 🌐 Python | 📅 2026-11-29 - An API wrapper for Discord written in Python.
 * [disco](https://github.com/b1naryth1ef/disco) ⚠️ Archived **(archived)** - Discord Python library for people that like to dance
 * [hata](https://github.com/HuyaneMatsu/hata) ⭐ 187 | 🐛 0 | 🌐 Python | 📅 2026-10-21 - Async Discord API wrapper.
 * [dislash.py](https://github.com/EQUENOS/dislash.py) ⚠️ Archived **(archived)** - A Python wrapper for discord slash-commands and buttons, designed to extend discord.py.
@@ -186,9 +186,9 @@ Something off? Want to contribute? Take a peek at [our contributing guide](CONTR
 
 ### Rust
 
-* [serenity](https://github.com/serenity-rs/serenity) ⭐ 5,668 | 🐛 51 | 🌐 Rust | 📅 2026-11-19 - A Rust library for the Discord API.
+* [serenity](https://github.com/serenity-rs/serenity) ⭐ 5,668 | 🐛 47 | 🌐 Rust | 📅 2026-11-29 - A Rust library for the Discord API.
 * [twilight](https://github.com/twilight-rs/twilight) ⭐ 892 | 🐛 80 | 🌐 Rust | 📅 2026-11-27 - Powerful, flexible, and scalable ecosystem of Rust libraries for the Discord API.
-* [songbird](https://github.com/serenity-rs/songbird) ⭐ 532 | 🐛 37 | 🌐 Rust | 📅 2026-11-03 - An async Rust library for the Discord voice API
+* [songbird](https://github.com/serenity-rs/songbird) ⭐ 533 | 🐛 37 | 🌐 Rust | 📅 2026-11-03 - An async Rust library for the Discord voice API
 * [discord-rs](https://github.com/SpaceManiac/discord-rs) ⭐ 397 | 🐛 18 | 🌐 Rust | 📅 2023-11-22 - Rust library for the Discord chat client API
 * [accord](https://github.com/passcod/accord) ⚠️ Archived **(archived)** - Discord API client to power Discord API clients via the power of love, friendship, and HTTP 💖
 * [automate](https://github.com/mbenoukaiss/automate) ⚠️ Archived **(archived)** - An asynchronous library to interact with Discord API
@@ -199,7 +199,7 @@ Something off? Want to contribute? Take a peek at [our contributing guide](CONTR
 
 ### Shell
 
-* [discord.sh](https://github.com/fieu/discord.sh) ⭐ 564 | 🐛 5 | 🌐 Shell | 📅 2026-10-08 - Write-only command-line Discord webhooks integration written in 100% Bash script
+* [discord.sh](https://github.com/fieu/discord.sh) ⭐ 563 | 🐛 5 | 🌐 Shell | 📅 2026-10-08 - Write-only command-line Discord webhooks integration written in 100% Bash script
 
 ### Swift
 
@@ -209,12 +209,12 @@ Something off? Want to contribute? Take a peek at [our contributing guide](CONTR
 
 ### TypeScript
 
-* [discord.js](https://github.com/discordjs/discord.js) ⭐ 26,840 | 🐛 130 | 🌐 TypeScript | 📅 2026-11-26 - A powerful JavaScript library for interacting with the Discord API
-* [discordeno](https://github.com/discordeno/discordeno) ⭐ 943 | 🐛 35 | 🌐 TypeScript | 📅 2026-11-28 - Discord API library for Node and Deno
-* [framework](https://github.com/sapphiredev/framework) ⭐ 757 | 🐛 20 | 🌐 TypeScript | 📅 2026-11-28 - Discord bot framework built on top of discord.js for advanced and amazing bots.
+* [discord.js](https://github.com/discordjs/discord.js) ⭐ 26,836 | 🐛 131 | 🌐 TypeScript | 📅 2026-11-26 - A powerful JavaScript library for interacting with the Discord API
+* [discordeno](https://github.com/discordeno/discordeno) ⭐ 943 | 🐛 35 | 🌐 TypeScript | 📅 2026-11-29 - Discord API library for Node and Deno
+* [framework](https://github.com/sapphiredev/framework) ⭐ 757 | 🐛 21 | 🌐 TypeScript | 📅 2026-11-28 - Discord bot framework built on top of discord.js for advanced and amazing bots.
 * [discord-interactions-js](https://github.com/discord/discord-interactions-js) ⭐ 522 | 🐛 7 | 🌐 TypeScript | 📅 2025-10-28 - JS/Node helpers for Discord Interactions
 * [slash-create](https://github.com/Snazzah/slash-create) ⭐ 364 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-15 - 🗡️ Creator and handler for Discord's slash commands
-* [seyfert](https://github.com/tiramisulabs/seyfert) ⭐ 334 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-25 - the black magic Discord framework 🧙‍♂️
+* [seyfert](https://github.com/tiramisulabs/seyfert) ⭐ 336 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-30 - the black magic Discord framework 🧙‍♂️
 * [voice](https://github.com/discordjs/voice) ⚠️ Archived **(archived)** - Implementation of the Discord Voice API for discord.js and other JS/TS libraries
 * [harmony](https://github.com/harmonyland/harmony) ⭐ 320 | 🐛 15 | 🌐 TypeScript | 📅 2026-09-21 - An easy to use Discord API Library for Deno.
 * [client](https://github.com/detritusjs/client) ⭐ 205 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-26 - A Typescript NodeJS library to interact with Discord's API, both Rest and Gateway.
@@ -228,4 +228,4 @@ Something off? Want to contribute? Take a peek at [our contributing guide](CONTR
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
